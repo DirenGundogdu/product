@@ -1,0 +1,15 @@
+/Users/diren/Projects/productProject/Product.Application/bin/Debug/net9.0/Product.Application.deps.json
+/Users/diren/Projects/productProject/Product.Application/bin/Debug/net9.0/Product.Application.dll
+/Users/diren/Projects/productProject/Product.Application/bin/Debug/net9.0/Product.Application.pdb
+/Users/diren/Projects/productProject/Product.Application/bin/Debug/net9.0/Product.Domain.dll
+/Users/diren/Projects/productProject/Product.Application/bin/Debug/net9.0/Product.Domain.pdb
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.csproj.AssemblyReference.cache
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.AssemblyInfoInputs.cache
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.AssemblyInfo.cs
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.csproj.CoreCompileInputs.cache
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product..7E280BC3.Up2Date
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.dll
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/refint/Product.Application.dll
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/Product.Application.pdb
+/Users/diren/Projects/productProject/Product.Application/obj/Debug/net9.0/ref/Product.Application.dll

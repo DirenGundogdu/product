@@ -1,0 +1,11 @@
+/Users/diren/Projects/productProject/Product.Domain/bin/Debug/net9.0/Product.Domain.deps.json
+/Users/diren/Projects/productProject/Product.Domain/bin/Debug/net9.0/Product.Domain.dll
+/Users/diren/Projects/productProject/Product.Domain/bin/Debug/net9.0/Product.Domain.pdb
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/Product.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/Product.Domain.AssemblyInfoInputs.cache
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/Product.Domain.AssemblyInfo.cs
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/Product.Domain.csproj.CoreCompileInputs.cache
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/Product.Domain.dll
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/refint/Product.Domain.dll
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/Product.Domain.pdb
+/Users/diren/Projects/productProject/Product.Domain/obj/Debug/net9.0/ref/Product.Domain.dll
